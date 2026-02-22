@@ -1,0 +1,6 @@
+# Keep internal application files private
+SRO_application/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
