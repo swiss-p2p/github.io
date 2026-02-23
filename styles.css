@@ -158,6 +158,29 @@ body::before {
   margin: 0 0 12px;
 }
 
+.status-badge {
+  margin: 0 0 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 0.77rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #03243f;
+  background: linear-gradient(120deg, #9fffdf, #67b8ff);
+  box-shadow: 0 10px 24px rgba(79, 212, 178, 0.25);
+}
+
+.status-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #00a675;
+}
+
 h1,
 h2,
 h3 {

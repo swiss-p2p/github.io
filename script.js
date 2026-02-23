@@ -5,6 +5,7 @@ const translations = {
     nav_compliance: "Compliance",
     nav_contact: "Contact",
     hero_eyebrow: "Swiss Crypto-Fiat Exchange Desk",
+    hero_sro_badge: "SRO Member - PolyReg",
     hero_title: "Exchange BTC, ETH, USDT and USDC directly with CHF.",
     hero_text:
       "Swissp2p GmbH offers fast and transparent crypto-to-fiat and fiat-to-crypto conversion for clients in Switzerland, with a compliance-first operating model.",
@@ -37,7 +38,7 @@ const translations = {
     compliance_eyebrow: "Regulatory Positioning",
     compliance_title: "Compliance is part of the product, not an afterthought.",
     compliance_text:
-      "Swissp2p GmbH has prepared and submitted its SRO documentation package to PolyReg and operates with AML-oriented controls including KYC, sanctions checks and transaction risk review.",
+      "Swissp2p GmbH is an approved SRO member with PolyReg and operates with AML-oriented controls including KYC, sanctions checks and transaction risk review.",
     compliance_note:
       "Note: Service availability may depend on onboarding status and applicable Swiss regulatory requirements.",
     status_title: "Company Snapshot",
@@ -47,6 +48,8 @@ const translations = {
     status_scope_value: "BTC/ETH/USDT/USDC to CHF exchange",
     status_channel: "Channels",
     status_channel_value: "Online platform (website/app roadmap)",
+    status_regulatory: "Regulatory Status",
+    status_regulatory_value: "SRO Member (PolyReg)",
     contact_eyebrow: "Contact",
     contact_title: "Talk to Swissp2p",
     contact_text:
@@ -59,6 +62,7 @@ const translations = {
     nav_compliance: "Compliance",
     nav_contact: "Kontakt",
     hero_eyebrow: "Schweizer Krypto-Fiat Exchange Desk",
+    hero_sro_badge: "SRO Mitglied - PolyReg",
     hero_title: "BTC, ETH, USDT und USDC direkt gegen CHF tauschen.",
     hero_text:
       "Swissp2p GmbH bietet schnelle und transparente Umtaeusche zwischen Krypto und Fiat fuer Kundinnen und Kunden in der Schweiz mit einem Compliance-First-Ansatz.",
@@ -91,7 +95,7 @@ const translations = {
     compliance_eyebrow: "Regulatorische Position",
     compliance_title: "Compliance ist Teil des Produkts.",
     compliance_text:
-      "Swissp2p GmbH hat das SRO-Unterlagenset bei PolyReg eingereicht und arbeitet mit AML-orientierten Kontrollen wie KYC, Sanktionspruefungen und Transaktionsrisiko-Checks.",
+      "Swissp2p GmbH ist als SRO-Mitglied bei PolyReg zugelassen und arbeitet mit AML-orientierten Kontrollen wie KYC, Sanktionspruefungen und Transaktionsrisiko-Checks.",
     compliance_note:
       "Hinweis: Die Verfuegbarkeit von Dienstleistungen kann von Onboarding-Status und regulatorischen Anforderungen abhaengen.",
     status_title: "Unternehmensprofil",
@@ -101,6 +105,8 @@ const translations = {
     status_scope_value: "BTC/ETH/USDT/USDC gegen CHF",
     status_channel: "Kanaele",
     status_channel_value: "Online Plattform (Website/App Roadmap)",
+    status_regulatory: "Regulatorischer Status",
+    status_regulatory_value: "SRO Mitglied (PolyReg)",
     contact_eyebrow: "Kontakt",
     contact_title: "Mit Swissp2p sprechen",
     contact_text:
